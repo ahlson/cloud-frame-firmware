@@ -1,0 +1,6 @@
+build/
+sdkconfig
+*.log
+main/app_config.h
+managed_components/
+dependencies.lock
